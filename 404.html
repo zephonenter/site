@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — ZEPHON ENTERPRISES</title>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    // GitHub Pages clean URL redirect
+    // Converts /ios → /ios/index.html internally via redirect trick
+    (function(){
+      var seg = window.location.pathname.replace(/^\/[^/]*/, '');
+      if(seg && seg !== '/') {
+        var q = seg.split('/').slice(1).join('/');
+        window.location.replace(
+          window.location.pathname.split('/')[0] + '/' +
+          (q || '') + (q ? '/index.html' : 'index.html')
+        );
+      }
+    })();
+  </script>
+</head>
+<body>
+<script src="./components.js"></script>
+<main>
+  <section class="hero" style="min-height:80vh;text-align:center;align-items:center;justify-content:center;">
+    <div class="hero-bg"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="hero-content" style="text-align:center;">
+      <div class="section-tag">404 Error</div>
+      <h1 style="font-family:'Syne',sans-serif;font-size:clamp(64px,12vw,140px);font-weight:800;background:linear-gradient(135deg,var(--accent),var(--accent3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:20px;">404</h1>
+      <p class="hero-sub" style="margin:0 auto 40px;">The page you're looking for doesn't exist or has been moved.</p>
+      <a href="./index.html" class="btn-primary">← Back to Home</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>

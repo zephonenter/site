@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — ZEPHON ENTERPRISES</title>
+  <meta name="description" content="Get in touch with ZEPHON ENTERPRISES. We're ready to discuss your mobile app project.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<script src="../components.js"></script>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" style="min-height:45vh;">
+    <div class="hero-bg"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="hero-content">
+      <div class="section-tag fade-up">Contact Us</div>
+      <h1 class="fade-up delay-1">
+        Let's Start a<br>
+        <span class="gradient-text">Conversation</span>
+      </h1>
+      <p class="hero-sub fade-up delay-2">
+        Have a project in mind? Questions about our services? We respond to every enquiry within 24 hours.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT GRID -->
+  <section class="section" style="padding-top:60px;">
+    <div class="contact-grid">
+      <!-- Form -->
+      <div class="contact-form-block">
+        <div class="section-tag" style="margin-bottom:24px;">Send a Message</div>
+        <form class="contact-page-form" id="contactPageForm">
+          <div class="form-field"><input type="text" placeholder="Your Name" required></div>
+          <div class="form-field"><input type="text" placeholder="Company"></div>
+          <div class="form-field"><input type="email" placeholder="Email Address" required></div>
+          <div class="form-field"><input type="tel" placeholder="Phone (optional)"></div>
+          <div class="form-field">
+            <select style="width:100%;background:var(--bg2);border:1px solid var(--border);border-radius:var(--radius-sm);padding:14px 18px;color:var(--text2);font-family:'DM Sans',sans-serif;font-size:14px;outline:none;-webkit-appearance:none;">
+              <option value="" disabled selected>Service of Interest</option>
+              <option>iOS Development</option>
+              <option>Android Development</option>
+              <option>App Publishing</option>
+              <option>Both iOS & Android</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-field"><textarea placeholder="Tell us about your project..." style="height:120px;"></textarea></div>
+          <button type="submit" class="btn-submit" id="contactSubmitBtn">Send Message</button>
+          <p class="modal-legal">
+            By submitting this form, you agree to the processing of personal data
+            in accordance with our <a href="../policy/index.html">Privacy Policy</a>.
+          </p>
+        </form>
+      </div>
+
+      <!-- Info -->
+      <div class="contact-info-block">
+        <div class="contact-card">
+          <div class="contact-card-icon">📍</div>
+          <div>
+            <h4>Registered Address</h4>
+            <p>Dunharrow, 44 High Street, Earith<br>HUNTINGDON, PE28 3PP<br>United Kingdom</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">📧</div>
+          <div>
+            <h4>Email</h4>
+            <p>hello@zephonenterprises.com<br>For project enquiries & general questions</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">⏰</div>
+          <div>
+            <h4>Response Time</h4>
+            <p>We reply to all enquiries within 24 hours on business days (Mon–Fri, 9:00–18:00 GMT).</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon">🏢</div>
+          <div>
+            <h4>Company Details</h4>
+            <p>ZEPHON ENTERPRISES LIMITED<br>Company Number: 16943883<br>Registered in England & Wales</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" style="padding-top:0;">
+    <div class="section-tag">FAQ</div>
+    <h2 class="section-title">Common <span class="gradient-text">Questions</span></h2>
+
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">💰</div>
+        <h3>How much does an app cost?</h3>
+        <p>Every project is scoped individually. After a discovery call, we provide a detailed estimate. MVP projects typically start from £15,000.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⏱️</div>
+        <h3>How long does development take?</h3>
+        <p>A focused MVP takes 6–10 weeks. Full-featured applications with complex backends typically take 3–6 months.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📝</div>
+        <h3>Do you sign NDAs?</h3>
+        <p>Absolutely. Every client engagement starts with a mutual NDA before any project details are discussed.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔄</div>
+        <h3>Do you offer ongoing support?</h3>
+        <p>Yes. We offer monthly retainer packages covering maintenance, updates, OS compatibility, and feature development.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+document.getElementById('contactPageForm')?.addEventListener('submit', function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('contactSubmitBtn');
+  btn.textContent = 'Message Sent! ✓';
+  btn.style.background = 'linear-gradient(135deg, #00C896, #00A87A)';
+  this.reset();
+  setTimeout(() => {
+    btn.textContent = 'Send Message';
+    btn.style.background = '';
+  }, 3000);
+});
+</script>
+
+</body>
+</html>
